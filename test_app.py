@@ -1,6 +1,6 @@
 import pytest
 
-
+#메롱
 @pytest.mark.parametrize("method,path,body", [
     ("get", "/scholarships", None),
     ("get", "/scholarships/tags", None),
